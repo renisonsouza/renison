@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Renison Souza | Portfólio</title>
+  
+  
+<meta name="description" content="Portfólio de Renison Souza, desenvolvedor front-end especializado em interfaces modernas, responsivas e focadas em experiência do usuário.">
+<meta name="keywords" content="Desenvolvedor Front-end, HTML, CSS, JavaScript, React, UI UX, Portfólio Front-end">
+<meta name="author" content="Renison Souza">
+<meta name="description" content="Renison Souza é desenvolvedor front-end especializado em interfaces modernas, responsivas e focadas em experiência do usuário. Portfólio com projetos em React, JavaScript e UI/UX.">
+<meta name="keywords" content="Desenvolvedor Front-end, Portfólio Front-end, React, JavaScript, UI UX, HTML, CSS">
+<meta name="author" content="Renison Souza">
+<meta property="og:title" content="Renison Souza | Desenvolvedor Front-end">
+<meta property="og:description" content="Interfaces modernas, responsivas e focadas em experiência do usuário. Veja meus projetos.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://seusite.com">
+<meta property="og:image" content="https://seusite.com/preview.png">
+
+
+
+<meta property="og:title" content="Renison Souza | Desenvolvedor Front-end">
+<meta property="og:description" content="Interfaces modernas, responsivas e focadas em performance e UX.">
+<meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+   <nav class="navbar">
+  <div class="nav-container">
+    <span class="logo">RENISON</span>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema">
+  <i class="fas fa-moon"></i>
+</button>
+
+
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#skills">Habilidades</a></li>
+      <li><a href="#projetos">Projetos</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </div>
+</nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Desenvolvedor Front-end</h1>
+    <p>
+      Crio interfaces modernas, responsivas e funcionais,
+      focadas em experiência do usuário e performance.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#projetos" class="btn primary">Ver Projetos</a>
+      <a href="#contato" class="btn outline">Entrar em Contato</a>
+    </div>
+  </div>
+</section>
+
+
+ 
+
+<script>
+  const hamburger = document.getElementById('hamburger');
+  const menu = document.getElementById('nav-menu');
+  const menuLinks = document.querySelectorAll('.nav-menu a');
+
+  hamburger.addEventListener('click', () => {
+    menu.classList.toggle('active');
+    hamburger.classList.toggle('active');
+  });
+
+  menuLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      menu.classList.remove('active');
+      hamburger.classList.remove('active');
+    });
+  });
+</script>
+
+
+<script>
+  const toggle = document.getElementById('theme-toggle');
+  const icon = toggle.querySelector('i');
+  const html = document.documentElement;
+
+  toggle.addEventListener('click', () => {
+    const isDark = html.getAttribute('data-theme') === 'dark';
+
+    html.setAttribute('data-theme', isDark ? 'light' : 'dark');
+
+    icon.classList.toggle('fa-moon', isDark);
+    icon.classList.toggle('fa-sun', !isDark);
+  });
+</script>
+
+
+
+  <section id="sobre" class="sobre">
+<h2>Sobre mim</h2>
+
+
+<p class="sobre-texto">
+Sou formado em <strong>Análise e Desenvolvimento de Sistemas</strong>, com foco em
+<strong>desenvolvimento front-end</strong> e criação de interfaces modernas,
+responsivas e intuitivas.
+</p>
+
+
+<p class="sobre-texto">
+Tenho experiência prática com tecnologias web e gosto de transformar ideias em
+produtos digitais funcionais, unindo <em>design</em>, <em>usabilidade</em> e
+<em>performance</em>.
+</p>
+
+
+
+</div>
+</section>
+
+<section class="processo">
+  <h2>Como eu trabalho</h2>
+
+  <div class="processo-grid">
+    <div class="processo-card">
+      <i class="fas fa-lightbulb"></i>
+      <h4>Planejamento</h4>
+      <p>Entendo a necessidade do projeto antes de escrever código.</p>
+    </div>
+
+    <div class="processo-card">
+      <i class="fas fa-pencil-ruler"></i>
+      <h4>Design & UX</h4>
+      <p>Foco em usabilidade, acessibilidade e experiência do usuário.</p>
+    </div>
+
+    <div class="processo-card">
+      <i class="fas fa-code"></i>
+      <h4>Desenvolvimento</h4>
+      <p>Código limpo, organizado e seguindo boas práticas.</p>
+    </div>
+
+    <div class="processo-card">
+      <i class="fas fa-rocket"></i>
+      <h4>Entrega</h4>
+      <p>Projeto otimizado, responsivo e pronto para produção.</p>
+    </div>
+  </div>
+</section>
+
+
+  <section id="skills">
+<h2>Habilidades</h2>
+<div class="skills">
+<div class="skill-card"><i class="fab fa-html5"></i><h4>HTML5</h4></div>
+<div class="skill-card"><i class="fab fa-css3-alt"></i><h4>CSS3</h4></div>
+<div class="skill-card"><i class="fab fa-js"></i><h4>JavaScript</h4></div>
+<div class="skill-card"><i class="fab fa-react"></i><h4>React</h4></div>
+<div class="skill-card"><i class="fab fa-node"></i><h4>Node.js</h4></div>
+<div class="skill-card"><i class="fab fa-figma"></i><h4>Figma</h4></div>
+
+
+<div class="skill-card"><i class="fas fa-mobile-alt"></i><h4>React Native</h4></div>
+<div class="skill-card"><i class="fas fa-database"></i><h4>MySQL</h4></div>
+<div class="skill-card"><i class="fas fa-database"></i><h4>PostgreSQL</h4></div>
+<div class="skill-card"><i class="fab fa-git-alt"></i><h4>Git</h4></div>
+<div class="skill-card"><i class="fas fa-project-diagram"></i><h4>Scrum</h4></div>
+<div class="skill-card"><i class="fas fa-paint-brush"></i><h4>UI / UX</h4></div>
+</div>
+</section>
+
+<section id="design">
+  <h2>Design Gráfico</h2>
+
+  <p class="design-texto">
+    Além do desenvolvimento front-end, também tenho experiência com
+    <strong>design gráfico</strong>, criando peças visuais modernas,
+    funcionais e alinhadas à identidade da marca.
+  </p>
+
+  <div class="design-grid">
+    <div class="design-card">
+      <i class="fas fa-palette"></i>
+      <h4>Identidade Visual</h4>
+      <p>Criação de logotipos, paleta de cores e conceitos visuais.</p>
+    </div>
+
+    <div class="design-card">
+      <i class="fas fa-layer-group"></i>
+      <h4>Artes Digitais</h4>
+      <p>Posts para redes sociais, banners e materiais promocionais.</p>
+    </div>
+
+    <div class="design-card">
+      <i class="fas fa-bezier-curve"></i>
+      <h4>UI Visual</h4>
+      <p>Layouts visuais para sites e aplicações.</p>
+    </div>
+  </div>
+
+  <div class="design-cta">
+    <a 
+      href="https://www.behance.net/SEU_USUARIO"
+      target="_blank"
+      class="btn primary"
+    >
+      Ver projetos no Behance
+    </a>
+  </div>
+</section>
+
+
+
+<section class="servicos">
+  <h2>O que eu posso desenvolver</h2>
+
+  <div class="servicos-grid">
+    <div class="servico">
+      <i class="fas fa-desktop"></i>
+      <h4>Landing Pages</h4>
+      <p>Páginas modernas, rápidas e focadas em conversão.</p>
+    </div>
+
+    <div class="servico">
+      <i class="fas fa-laptop-code"></i>
+      <h4>Sites Responsivos</h4>
+      <p>Layouts adaptáveis para todos os dispositivos.</p>
+    </div>
+
+    <div class="servico">
+      <i class="fas fa-layer-group"></i>
+      <h4>Interfaces UI</h4>
+      <p>Design limpo e funcional com foco em UX.</p>
+    </div>
+
+    <div class="servico">
+      <i class="fas fa-tools"></i>
+      <h4>Manutenção Front-end</h4>
+      <p>Ajustes, melhorias e evolução de sistemas existentes.</p>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="projetos">
+  <h2>Projetos</h2>
+
+  <div class="projetos">
+
+    <div class="projeto">
+      <h3>App Clima</h3>
+      <p>Aplicação de previsão do tempo consumindo API externa, com layout responsivo.</p>
+
+      <div class="projeto-tags">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>API</span>
+      </div>
+
+      <div class="projeto-links">
+        <a href="#" target="_blank">Ver Demo</a>
+        <a href="#" target="_blank">GitHub</a>
+      </div>
+    </div>
+
+    <div class="projeto">
+      <h3>Sistema Web</h3>
+      <p>Frontend em React integrado com backend Node + Express.</p>
+
+      <div class="projeto-tags">
+        <span>React</span>
+        <span>Node.js</span>
+        <span>Express</span>
+        <span>API REST</span>
+      </div>
+
+      <div class="projeto-links">
+        <a href="#" target="_blank">Ver Projeto</a>
+        <a href="#" target="_blank">GitHub</a>
+      </div>
+    </div>
+
+    <div class="projeto">
+      <h3>Landing Page Profissional</h3>
+      <p>Landing page moderna focada em conversão e responsividade.</p>
+
+      <div class="projeto-tags">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>UX</span>
+      </div>
+
+      <div class="projeto-links">
+        <a href="#" target="_blank">Ver Site</a>
+      </div>
+    </div>
+
+    <div class="projeto">
+      <h3>Dashboard Administrativo</h3>
+      <p>Dashboard com gráficos, organização de dados e interface moderna.</p>
+
+      <div class="projeto-tags">
+        <span>React</span>
+        <span>Charts</span>
+        <span>UI</span>
+      </div>
+
+      <div class="projeto-links">
+        <a href="#" target="_blank">Ver Projeto</a>
+        <a href="#" target="_blank">GitHub</a>
+      </div>
+    </div>
+
+    <div class="projeto">
+      <h3>Portfólio Pessoal</h3>
+      <p>Portfólio profissional com menu responsivo e design clean.</p>
+
+      <div class="projeto-tags">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+      </div>
+
+      <div class="projeto-links">
+        <a href="#" target="_blank">Ver Site</a>
+        <a href="#" target="_blank">GitHub</a>
+      </div>
+    </div>
+
+    <div class="projeto">
+      <h3>API REST</h3>
+      <p>API em Node.js com validações e integração com banco de dados.</p>
+
+      <div class="projeto-tags">
+        <span>Node.js</span>
+        <span>Express</span>
+        <span>MySQL</span>
+      </div>
+
+      <div class="projeto-links">
+        <a href="#" target="_blank">Documentação</a>
+        <a href="#" target="_blank">GitHub</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="cta">
+  <h2>Tem um projeto em mente ou quer evoluir sua presença digital?</h2>
+  <p style="margin-bottom:30px;">
+    Estou pronto para transformar sua ideia em uma interface moderna, rápida e funcional.
+  </p>
+  <a href="#contato" class="btn primary">Entrar em contato</a>
+</section>
+
+
+
+  <footer id="contato">
+    <p>Vamos conversar?</p>
+    <div style="margin-top:15px;">
+      <a href="https://github.com/renisonsouza" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://linkedin.com/in/renison-souza" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="mailto:souza.renison@gmail.com"><i class="fas fa-envelope"></i></a>
+    </div>
+    <p style="margin-top:20px; font-size:0.85rem;">2026 ©  Renison Souza</p>
+  </footer>
+
+</body>
+</html>
